@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="1200" height="150" rx="22" fill="#eff4fc"/>
+<g font-size="15" font-weight="700">
+<rect x="30" y="25" width="170" height="70" rx="16" fill="#1557ff"/><text x="44" y="120" fill="#0b1638">Brand #1557FF</text>
+<rect x="220" y="25" width="170" height="70" rx="16" fill="#0b1638"/><text x="234" y="120" fill="#0b1638">Navy #0B1638</text>
+<rect x="410" y="25" width="170" height="70" rx="16" fill="#7a5af8"/><text x="424" y="120" fill="#0b1638">Violet #7A5AF8</text>
+<rect x="600" y="25" width="170" height="70" rx="16" fill="#e7eefc" stroke="#c7d7ff"/><text x="614" y="120" fill="#0b1638">Tile #E7EEFC</text>
+<rect x="790" y="25" width="170" height="70" rx="16" fill="#ffffff" stroke="#e4eaf6"/><text x="804" y="120" fill="#0b1638">Card #FFFFFF</text>
+<rect x="980" y="25" width="190" height="70" rx="16" fill="#6b7591"/><text x="994" y="120" fill="#0b1638">Muted #6B7591</text>
+</g></svg>

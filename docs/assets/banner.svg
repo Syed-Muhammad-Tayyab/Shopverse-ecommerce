@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Plus Jakarta Sans','Segoe UI',Inter,Arial,sans-serif">
+  <!-- Developed by Syed Muhammad Tayyab -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16286a"/><stop offset=".55" stop-color="#0b1638"/><stop offset="1" stop-color="#0b1638"/></linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#1557ff" stop-opacity=".75"/><stop offset="1" stop-color="#1557ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#7a5af8" stop-opacity=".6"/><stop offset="1" stop-color="#7a5af8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#7fa2ff"/><stop offset="1" stop-color="#b9a8ff"/></linearGradient>
+    <clipPath id="r"><rect width="1200" height="420" rx="28"/></clipPath>
+    <style>
+      .f1{animation:f 7s ease-in-out infinite}.f2{animation:f 9s ease-in-out infinite reverse}
+      @keyframes f{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-25px)}}
+      .pop{animation:pop 1s cubic-bezier(.22,1,.36,1) both}
+      @keyframes pop{0%{opacity:0;transform:scale(.5)}100%{opacity:1;transform:scale(1)}}
+      .up{animation:up .9s cubic-bezier(.22,1,.36,1) both}.d1{animation-delay:.25s}.d2{animation-delay:.45s}.d3{animation-delay:.65s}.d4{animation-delay:.85s}
+      @keyframes up{0%{opacity:0;transform:translateY(24px)}100%{opacity:1;transform:translateY(0)}}
+      .chip{animation:bob 4s ease-in-out infinite}.c2{animation-delay:-1.3s}.c3{animation-delay:-2.6s}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <circle class="f1" cx="180" cy="60" r="320" fill="url(#g1)"/>
+    <circle class="f2" cx="1080" cy="420" r="300" fill="url(#g2)"/>
+    <g opacity=".07" stroke="#fff"><path d="M0 105H1200M0 210H1200M0 315H1200"/><path d="M200 0V420M400 0V420M600 0V420M800 0V420M1000 0V420"/></g>
+
+    <g class="pop" style="transform-origin:150px 210px">
+      <rect x="80" y="140" width="140" height="140" rx="36" fill="#1557ff"/>
+      <g transform="translate(108 168) scale(3.5)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></g>
+    </g>
+    <text class="up d1" x="260" y="200" font-size="84" font-weight="800" fill="#fff" letter-spacing="-3">Shop<tspan fill="url(#tx)">Verse</tspan></text>
+    <text class="up d2" x="264" y="248" font-size="28" font-weight="600" fill="#c9d6ff">Every brand. One cart. Full-stack store.</text>
+    <g class="up d3"><rect x="262" y="276" width="408" height="44" rx="22" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".2"/>
+      <text x="284" y="305" font-size="19" font-weight="700" fill="#fff">Developed by <tspan fill="#9db7ff">Syed Muhammad Tayyab</tspan></text></g>
+    <g class="up d4" font-size="15" font-weight="700" fill="#fff">
+      <rect x="262" y="338" width="108" height="32" rx="16" fill="#1557ff"/><text x="281" y="359">Next.js 16</text>
+      <rect x="380" y="338" width="96" height="32" rx="16" fill="#ffffff" fill-opacity=".12"/><text x="398" y="359">React 19</text>
+      <rect x="486" y="338" width="118" height="32" rx="16" fill="#ffffff" fill-opacity=".12"/><text x="503" y="359">Tailwind v4</text>
+      <rect x="614" y="338" width="98" height="32" rx="16" fill="#ffffff" fill-opacity=".12"/><text x="631" y="359">MongoDB</text>
+      <rect x="722" y="338" width="88" height="32" rx="16" fill="#ffffff" fill-opacity=".12"/><text x="740" y="359">Vercel</text>
+    </g>
+
+    <g class="chip"><rect x="900" y="70" width="230" height="74" rx="22" fill="#fff"/><rect x="914" y="84" width="46" height="46" rx="14" fill="#e7eefc"/><text x="926" y="116" font-size="24">👟</text><text x="972" y="104" font-size="13" font-weight="700" fill="#6b7591">SHOES · NIKE</text><text x="972" y="128" font-size="20" font-weight="800" fill="#1557ff">$129.00</text></g>
+    <g class="chip c2"><rect x="940" y="170" width="220" height="74" rx="22" fill="#1557ff"/><text x="962" y="204" font-size="13" font-weight="700" fill="#c9d6ff">ADMIN DASHBOARD</text><text x="962" y="230" font-size="22" font-weight="800" fill="#fff">Live analytics</text></g>
+    <g class="chip c3"><rect x="890" y="270" width="240" height="74" rx="22" fill="#fff"/><text x="908" y="302" font-size="22">💬</text><text x="944" y="298" font-size="13" font-weight="700" fill="#6b7591">NEW MESSAGE</text><text x="944" y="322" font-size="16" font-weight="800" fill="#0b1638">“Size 10 in stock?”</text></g>
+  </g>
+</svg>
