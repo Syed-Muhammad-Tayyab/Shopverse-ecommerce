@@ -330,6 +330,14 @@ All of these are optional for local use. Copy `.env.example` to `.env.local` if 
 | `ADMIN_EMAIL` | `admin@shopverse.com` | First admin account (created on first run) |
 | `ADMIN_PASSWORD` | `admin123` | First admin password |
 
+## 🌍 Live on GitHub Pages
+
+**https://syed-muhammad-tayyab.github.io/Shopverse-ecommerce/**
+
+Every push to `main` runs [`pages.yml`](.github/workflows/pages.yml), which builds the site with `npm run build:pages` and publishes it. One-time setup: **Settings → Pages → Source → GitHub Actions**.
+
+GitHub Pages only serves static files, so in this build the same `app/api` route files run inside the browser ([`pages-demo`](pages-demo)). Orders, accounts and admin changes are saved in the visitor's own browser. For one shared database, deploy on Vercel with MongoDB (below).
+
 ## ▲ Deploy on Vercel
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Syed-Muhammad-Tayyab/shopverse-ecommerce&env=JWT_SECRET,MONGODB_URI&envDescription=JWT_SECRET%20signs%20sessions.%20MONGODB_URI%20keeps%20data%20permanently.)
